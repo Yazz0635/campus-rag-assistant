@@ -1,0 +1,19 @@
+{
+  "name": "campus-rag-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway for the Campus Policies RAG system (Team 18). Routes frontend requests to the FastAPI NLP microservice and manages conversation sessions.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
